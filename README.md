@@ -36,7 +36,12 @@ To build a classification model that can identify phone addiction levels using:
  Team Contributions
 ---------------------
 
-MemberRoleWork DoneMember 1EDAData analysis, visualization, insightsMember 2PreprocessingData cleaning, feature engineeringMember 3ModelingModel training & evaluationMember 4IntegrationFinal pipeline & predictions
+| Member     | Role            | Work Done                                    |
+|------------|-----------------|----------------------------------------------|
+| Gowri Nandana | EDA             | Data analysis, visualization, insights       |
+| Timmasarthi Neha | Preprocessing   | Data cleaning, feature engineering           |
+| Henna H Kabeer | Modeling        | Model training & evaluation                   |
+| Swathy V V | Integration     | Final pipeline & predictions                  |
 
  Project Files
 ----------------
