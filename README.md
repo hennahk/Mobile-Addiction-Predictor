@@ -129,7 +129,8 @@ The notebook is divided into the following sections:
  Results
 ----------
 
-ModelAccuracyLogistic RegressionXX%Random ForestXX%
+Model    | Logistic Regression   | Random Forest
+Accuracy | 0.53%                 | 0.588%
 
  Best Model: **Random Forest**
 
